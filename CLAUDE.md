@@ -22,13 +22,16 @@ Live at https://connabyss.github.io/cold-case/.
 
 - **Merging into the default branch deploys.** GitHub Pages serves the repo's default branch (today it is
   `claude/project-thread-cx4blx`; there is no `main`), so a merge is live within a minute or two.
-  Open PRs against the default branch, and only connabyss merges.
+  Open PRs against the default branch. Claude may merge (see Rules), so check the page before merging.
 
 ## Rules (from connabyss)
 
 - Commit as `CH <340279802+connabyss@users.noreply.github.com>` (the GitHub no-reply address), never a personal email.
 - Fewer PRs with more changes each. Batch related work into one PR; overlapping fixes always go in ONE PR.
-- Don't merge. Open the PR, assign connabyss, request their review, and let them merge.
+- Merging (connabyss OK'd 2026-12-10: "You can merge any of my PRs in any of my repos"): open the PR and assign
+  connabyss. Claude may squash-merge its own PR once `node tests/clues.test.js` passes on the exact head, every check
+  is green, every bot comment is handled and a page change has passed the screenshot check, pinned to that head's
+  SHA. That OK covers the deploy the merge causes.
 - No PRs, issues or comments on other people's repos unless connabyss picked that repo.
 - Nothing goes live or gets posted without connabyss's OK.
 - It roasts code, not people: keep every line about the projects, never the person.
